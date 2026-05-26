@@ -1,0 +1,86 @@
+.add-user-page {
+  padding: clamp(16px, 2.4vw, 30px);
+}
+
+.admin-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(220px, 1fr));
+  gap: 18px;
+  max-width: 880px;
+  border: 1px solid #242a30;
+  background: #151719;
+  border-radius: 8px;
+  padding: 22px;
+  box-shadow: var(--shadow);
+}
+
+.admin-form label {
+  display: grid;
+  gap: 8px;
+  color: #c9d2d8;
+  font-size: 14px;
+}
+
+.admin-form input,
+.admin-form select,
+.admin-form textarea {
+  width: 100%;
+  border: 1px solid #2b343a;
+  background: #0d1114;
+  color: #fff;
+  border-radius: 8px;
+  min-height: 48px;
+  padding: 0 14px;
+  outline: 0;
+}
+
+.admin-form textarea {
+  min-height: 120px;
+  padding-top: 12px;
+  resize: vertical;
+}
+
+.admin-form input:focus,
+.admin-form select:focus,
+.admin-form textarea:focus {
+  border-color: #18c5c8;
+  box-shadow: 0 0 0 3px rgba(24, 197, 200, 0.14);
+}
+
+.wide-field,
+.form-actions {
+  grid-column: 1 / -1;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.form-actions button {
+  min-height: 42px;
+  border-radius: 8px;
+  padding: 0 16px;
+  cursor: pointer;
+}
+
+.form-actions button:first-child {
+  border: 1px solid #30373d;
+  color: #cbd4da;
+  background: #101418;
+}
+
+.form-actions button:last-child {
+  border: 0;
+  color: #03110c;
+  background: #18d493;
+  font-weight: 800;
+}
+
+@media (max-width: 760px) {
+  .admin-form {
+    grid-template-columns: 1fr;
+    padding: 16px;
+  }
+}

@@ -1,0 +1,145 @@
+.navbar {
+  min-height: 78px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 18px;
+  padding: 16px 28px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(9, 12, 15, 0.9);
+  backdrop-filter: blur(18px);
+  position: sticky;
+  top: 0;
+  z-index: 4;
+}
+
+.navbar-title {
+  min-width: 0;
+}
+
+.navbar-title span {
+  color: #8f9aa3;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
+
+.navbar-title h1 {
+  margin: 4px 0 0;
+  font-size: 24px;
+  line-height: 1.15;
+  overflow-wrap: anywhere;
+}
+
+.navbar-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+  min-width: 0;
+}
+
+.account-chip {
+  min-width: 0;
+  display: grid;
+  grid-template-columns: 38px minmax(0, 1fr);
+  align-items: center;
+  gap: 10px;
+  border: 1px solid #263039;
+  background: #11161a;
+  border-radius: 8px;
+  padding: 7px 10px 7px 7px;
+}
+
+.account-chip b {
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  border-radius: 8px;
+  color: #03110c;
+  background: #18d493;
+  font-size: 13px;
+}
+
+.account-chip strong,
+.account-chip small {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.account-chip strong {
+  color: #f4f8fb;
+  font-size: 14px;
+}
+
+.account-chip small {
+  color: #8f9aa3;
+  font-size: 12px;
+}
+
+.navbar button {
+  border: 1px solid #30373d;
+  color: #cbd4da;
+  background: #15191d;
+  border-radius: 8px;
+  min-height: 42px;
+  padding: 0 14px;
+  cursor: pointer;
+  transition: transform 160ms ease, border-color 160ms ease, background 160ms ease;
+}
+
+.navbar button:hover {
+  border-color: #18c5c8;
+  transform: translateY(-1px);
+}
+
+.navbar .date-chip {
+  white-space: nowrap;
+}
+
+.navbar .logout-button {
+  color: #06130d;
+  border-color: transparent;
+  background: #18d493;
+  font-weight: 800;
+}
+
+@media (max-width: 880px) {
+  .navbar {
+    align-items: stretch;
+    flex-direction: column;
+    padding: 16px;
+  }
+
+  .navbar-actions {
+    justify-content: stretch;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto auto;
+  }
+}
+
+@media (max-width: 560px) {
+  .navbar {
+    padding: 14px;
+  }
+
+  .navbar-title h1 {
+    font-size: 22px;
+  }
+
+  .navbar-actions {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .account-chip {
+    grid-column: 1 / -1;
+  }
+
+  .navbar button {
+    width: 100%;
+    padding: 0 10px;
+  }
+}

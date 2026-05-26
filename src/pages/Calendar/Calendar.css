@@ -1,0 +1,87 @@
+.calendar-page {
+  padding: clamp(16px, 2.4vw, 30px);
+}
+
+.calendar-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(280px, 340px);
+  gap: 16px;
+}
+
+.month-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 8px;
+  border: 1px solid #242a30;
+  background: #151719;
+  border-radius: 8px;
+  padding: 14px;
+  box-shadow: var(--shadow);
+}
+
+.month-grid button {
+  aspect-ratio: 1;
+  border: 1px solid #283038;
+  color: #cbd4da;
+  background: #101418;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: border-color 160ms ease, transform 160ms ease;
+}
+
+.month-grid button:hover {
+  border-color: #18c5c8;
+  transform: translateY(-1px);
+}
+
+.month-grid button.marked {
+  color: #03110c;
+  background: #18d493;
+  font-weight: 800;
+}
+
+.event-list {
+  display: grid;
+  gap: 10px;
+}
+
+.event-list article {
+  display: grid;
+  grid-template-columns: 72px 1fr;
+  gap: 14px;
+  border: 1px solid #242a30;
+  background: #151719;
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: var(--shadow);
+}
+
+.event-list strong {
+  color: #18c5c8;
+}
+
+.event-list h3 {
+  margin: 0 0 6px;
+  font-size: 16px;
+}
+
+.event-list span {
+  color: #8f9aa3;
+}
+
+@media (max-width: 860px) {
+  .calendar-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 520px) {
+  .month-grid {
+    gap: 5px;
+    padding: 10px;
+  }
+
+  .month-grid button {
+    border-radius: 6px;
+  }
+}

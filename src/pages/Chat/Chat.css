@@ -1,0 +1,143 @@
+.chat-page {
+  padding: clamp(16px, 2.4vw, 30px);
+}
+
+.chat-layout {
+  display: grid;
+  grid-template-columns: 220px minmax(0, 1fr);
+  gap: 16px;
+}
+
+.chat-list,
+.chat-window {
+  border: 1px solid #242a30;
+  background: #151719;
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+}
+
+.chat-list {
+  display: grid;
+  align-content: start;
+  padding: 10px;
+}
+
+.chat-list button {
+  display: grid;
+  gap: 4px;
+  border: 0;
+  color: #cbd4da;
+  background: transparent;
+  border-radius: 8px;
+  min-height: 44px;
+  text-align: left;
+  padding: 0 12px;
+  cursor: pointer;
+  transition: background 160ms ease, transform 160ms ease;
+}
+
+.chat-list button.active,
+.chat-list button:hover {
+  background: #20262b;
+  color: #fff;
+}
+
+.chat-list button:hover {
+  transform: translateY(-1px);
+}
+
+.chat-list small {
+  color: #8f9aa3;
+}
+
+.chat-list button.active small {
+  color: #18d493;
+}
+
+.chat-window {
+  min-height: min(58vh, 540px);
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  gap: 12px;
+  padding: 18px;
+}
+
+.messages-list {
+  display: grid;
+  align-content: end;
+  gap: 12px;
+  min-height: 0;
+  overflow-y: auto;
+}
+
+.message {
+  max-width: 620px;
+  border: 1px solid #252c32;
+  background: #101418;
+  border-radius: 8px;
+  padding: 14px;
+  overflow-wrap: anywhere;
+}
+
+.admin-message {
+  justify-self: end;
+  border-color: rgba(24, 212, 147, 0.35);
+  background: rgba(24, 212, 147, 0.08);
+}
+
+.message b {
+  color: #18c5c8;
+}
+
+.message p {
+  margin: 8px 0;
+  color: #e4ebef;
+}
+
+.message span {
+  color: #8f9aa3;
+  font-size: 12px;
+}
+
+.chat-compose {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 10px;
+}
+
+.chat-compose input {
+  border: 1px solid #2b343a;
+  background: #0d1114;
+  color: #fff;
+  border-radius: 8px;
+  min-height: 46px;
+  padding: 0 14px;
+}
+
+.chat-compose button {
+  border: 0;
+  color: #03110c;
+  background: #18d493;
+  border-radius: 8px;
+  padding: 0 18px;
+  font-weight: 800;
+}
+
+@media (max-width: 760px) {
+  .chat-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .chat-list {
+    display: flex;
+    overflow-x: auto;
+  }
+
+  .chat-list button {
+    flex: 0 0 138px;
+  }
+
+  .chat-compose {
+    grid-template-columns: 1fr;
+  }
+}

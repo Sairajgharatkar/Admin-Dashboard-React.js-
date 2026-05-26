@@ -1,0 +1,55 @@
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 16px;
+}
+
+.project-card {
+  border: 1px solid #242a30;
+  background: #151719;
+  border-radius: 8px;
+  padding: 18px;
+  box-shadow: var(--shadow);
+  transition: transform 160ms ease, border-color 160ms ease;
+}
+
+.project-card:hover {
+  border-color: #33404a;
+  transform: translateY(-2px);
+}
+
+.project-card span {
+  color: #18c5c8;
+  font-size: 13px;
+}
+
+.project-card h3 {
+  min-height: 58px;
+  margin: 12px 0 18px;
+  font-size: 20px;
+}
+
+.progress-line {
+  height: 8px;
+  background: #273038;
+  border-radius: 99px;
+  overflow: hidden;
+}
+
+.progress-line i {
+  display: block;
+  height: 100%;
+  background: #18d493;
+}
+
+.project-card strong {
+  display: block;
+  margin-top: 12px;
+  font-size: 22px;
+}
+
+@media (max-width: 640px) {
+  .project-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,55 @@
+.stats-card {
+  min-height: 118px;
+  border: 1px solid #242a30;
+  background: #151719;
+  border-radius: 8px;
+  padding: 18px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  transition: transform 160ms ease, border-color 160ms ease;
+}
+
+.stats-card:hover {
+  border-color: #33404a;
+  transform: translateY(-2px);
+}
+
+.stats-card::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  height: 4px;
+  background: #18d493;
+}
+
+.stats-card.blue::after {
+  background: #118cf0;
+}
+
+.stats-card.orange::after {
+  background: #ff8b3d;
+}
+
+.stats-card.red::after {
+  background: #ff4e64;
+}
+
+.stats-card span {
+  color: #9ba7af;
+  font-size: 13px;
+}
+
+.stats-card strong {
+  display: block;
+  margin-top: 13px;
+  font-size: 32px;
+  font-weight: 500;
+}
+
+.stats-card small {
+  display: block;
+  margin-top: 8px;
+  color: #18d493;
+  font-size: 12px;
+}
